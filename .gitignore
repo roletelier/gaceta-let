@@ -1,0 +1,6 @@
+# solo se publica la web y el codigo; los datos de trabajo y notas quedan en el computador
+data/
+CLAUDE.md
+solicitud-AEPD.md
+.claude/
+__pycache__/

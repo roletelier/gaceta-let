@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gaceta Let · protección de datos en simple</title>
+<style>
+/* Formato newsletter. Parte del estilo se basa en Hugo PaperMod (MIT), ver LICENCIA-PaperMod.txt */
+:root{--bg:#fff;--texto:#10262a;--suave:#566a6d;--linea:#e2eaea;--accent:#0e6b6f;--oscuro:#0d3b40;--lima:#d8f26a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;color:var(--texto);background:var(--bg);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}h1,h2,h3,h4{line-height:1.25;letter-spacing:-.015em}
+.ancho{max-width:1040px;margin:auto;padding-left:24px;padding-right:24px}
+.cabecera{background:var(--oscuro);color:#c5dcdd;padding:28px 0 32px}
+.cabecera nav{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.marca{font:700 34px/1.2 Georgia,"Times New Roman",serif;color:#fff}.cabecera a{color:var(--lima);font-size:14px}
+h1{color:#fff;font-size:22px;margin:14px 0 2px}.bajada{margin:0}.edicion{margin:14px 0 0;font-size:13px;color:var(--lima)}
+.pagina{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:56px;align-items:start;padding-top:32px}
+aside{border-left:1px solid var(--linea);padding-left:28px;font-size:14px;color:var(--suave)}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--texto);margin:28px 0 8px}aside h2:first-child{margin-top:0}aside p{margin:0 0 8px}
+aside ol{margin:0;padding-left:18px}aside li{margin:4px 0}aside li b{color:var(--texto)}
+input,select{width:100%;padding:11px 14px;border:1px solid var(--linea);border-radius:8px;font:inherit;font-size:15px;background:#fff;color:var(--texto)}
+#q{background:#f1f6f6;border-color:transparent}
+input:focus,select:focus{outline:0;border-color:var(--accent)}summary:focus-visible,button:focus-visible,a:focus-visible,label:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+.cabecera a:focus-visible{outline-color:var(--lima)}
+fieldset{border:0;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 16px}legend{position:absolute;width:1px;height:1px;overflow:hidden}
+fieldset label{position:relative;display:inline-flex;gap:5px;align-items:center;font-size:14px;color:var(--suave);cursor:pointer;border-bottom:2px solid transparent}
+fieldset label input{position:absolute;opacity:0;width:1px;height:1px}fieldset label span{font-size:12px}
+fieldset label:has(input:checked){color:var(--texto);border-bottom-color:var(--accent);font-weight:600}
+.mas{margin-top:10px;font-size:14px}.mas>summary{cursor:pointer;color:var(--suave)}.mas select{margin-top:8px}
+.barrafiltros{display:flex;justify-content:space-between;margin-top:24px;font-size:13px;color:var(--suave)}
+#limpiar{font:inherit;background:none;border:0;padding:0;color:var(--accent);cursor:pointer}
+.origen{margin:14px 0 0;font-size:15px;font-weight:700;border-left:4px solid var(--accent);padding-left:12px}
+.mes{margin:40px 0 0;padding-bottom:8px;border-bottom:2px solid var(--texto);font-size:14px;text-transform:uppercase;letter-spacing:.08em}
+.entrada{border-bottom:1px solid var(--linea)}.entrada>summary{display:block;list-style:none;cursor:pointer;padding:22px 0}.entrada>summary::-webkit-details-marker{display:none}
+.entrada h2{font:700 22px/1.3 Georgia,"Times New Roman",serif;margin:0}.entrada>summary:hover h2{color:var(--accent)}
+.resumen{display:block;margin:8px 0;font-size:15px;color:var(--suave)}.resumen strong{color:var(--texto)}
+.meta{display:block;font-size:13px;color:var(--suave)}.ver{color:var(--accent)}.ver::after{content:" ↓"}.entrada[open] .ver::after{content:" ↑"}
+.nuevo{display:inline-block;margin-bottom:8px;background:var(--lima);color:var(--oscuro);border-radius:999px;padding:0 10px;font-size:12px;font-weight:700}
+.detalle{padding:0 0 26px;font-size:15px}.detalle h4{margin:18px 0 4px;font-size:14px}.detalle p{margin:0}.s{font-size:13px;color:var(--suave)}.detalle .s{margin-top:14px}.pie{margin-top:16px;font-size:14px}
+.estad{margin-top:32px}.panel{font-size:14px;color:var(--suave);padding:14px 0;border-top:1px solid var(--linea)}.panel h3{margin:0 0 6px;font-size:15px;color:var(--texto)}
+.barra{margin:10px 0;font-size:13px}.barra i{display:block;height:4px;background:var(--accent);margin-top:4px}
+footer{margin-top:56px;border-top:1px solid var(--linea);padding-top:20px;padding-bottom:40px;font-size:13px;color:var(--suave)}footer p{margin:0 0 8px}footer a{color:inherit}
+[hidden]{display:none!important}
+@media(max-width:800px){.pagina{grid-template-columns:minmax(0,1fr);gap:40px}aside{border-left:0;border-top:2px solid var(--texto);padding:24px 0 0}.marca{font-size:28px}.entrada h2{font-size:20px}}
+.auto{background:#eef6f6;margin:0 0 24px;padding:16px;border-radius:8px}.auto h2{margin-top:0!important;color:var(--accent)}
+</style></head><body>
+<header class="cabecera"><div class="ancho">
+<nav><span class="marca">Gaceta Let</span><a class="linkedin" target="_blank" rel="noopener" hidden>LinkedIn</a></nav>
+<h1>Sentencias y resoluciones en simple</h1>
+<p class="bajada">Cómo se baja la ley en casos reales.</p>
+<p class="edicion">Se actualiza cada lunes · Actualizada el <span id="fecha">…</span> · Por María del Rosario Letelier Vargas, abogada DPO</p>
+</div></header>
+<div class="ancho pagina">
+<main>
+<input id="q" type="search" placeholder="Buscar por empresa, tema, artículo o rol" aria-label="Buscar">
+<fieldset id="f-pais"><legend>País</legend></fieldset>
+<details class="mas"><summary>Más filtros</summary>
+<fieldset id="f-sector"><legend>Sector</legend></fieldset>
+<select id="autoridad" aria-label="Autoridad"></select><select id="conducta" aria-label="Conducta"></select>
+<select id="rango" aria-label="Rango de multa"><option value="">Toda multa</option><option value="0-2000000">Hasta 2 millones €</option><option value="2000000-5000000">2 a 5 millones €</option><option value="5000000-1e12">Más de 5 millones €</option></select>
+</details>
+<div class="barrafiltros"><span id="total" aria-live="polite"></span><button id="limpiar" type="button">Limpiar filtros</button></div>
+<p class="origen" id="origen"></p>
+<div id="lista"></div>
+<details class="mas estad"><summary>Ver estadísticas</summary>
+<section class="panel"><h3>Multas por mes de publicación</h3><div id="g1"></div></section>
+<section class="panel"><h3>Conductas más sancionadas</h3><div id="g2"></div></section><section class="panel"><h3>Sectores</h3><div id="g3"></div></section>
+</details>
+</main>
+<aside>
+<h2>Sobre esta gaceta</h2>
+<p>Gaceta Let publica fallos, sentencias y resoluciones sobre protección de datos personales de países de Iberoamérica y del Tribunal de Justicia de la Unión Europea. Muestran cómo aplican la ley los tribunales, las autoridades de protección de datos y otros órganos administrativos.</p>
+<p>En Chile, la Ley 21.719 de protección de datos personales rige desde el 15 de octubre de 2027.</p>
+<p><b id="k1">–</b> casos publicados.</p>
+<h2>Para quién</h2>
+<p>Equipos legales, profesionales en protección de datos personales y cualquier persona que quiera llevar la ley a la práctica.</p>
+</aside>
+</div>
+<footer class="ancho">
+<p><b>Privacidad y reutilización.</b> Solo se nombra a personas jurídicas y organismos públicos. No se reidentifica a nadie. Se publica un resumen propio con enlace a la fuente, nunca el texto íntegro.</p>
+<p>Contenido informativo, no constituye asesoría legal. Correcciones a <a href="mailto:marilete@ucm.es">marilete@ucm.es</a>.</p>
+</footer>
+<script>
+const LINKEDIN="https://www.linkedin.com/in/rosarioletelierv"; // dirección completa del perfil
+if(LINKEDIN)document.querySelectorAll(".linkedin").forEach(e=>{e.href=LINKEDIN;e.hidden=false});
+const $=id=>document.getElementById(id), eur=n=>n==null?"s/d":n.toLocaleString("es-CL")+" €";
+const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+let datos=[];
+const esNuevo=r=>!!r.agregada&&Date.now()-new Date(r.agregada+"T00:00")<7*864e5;
+const BANDERA={"Chile":"🇨🇱","Unión Europea":"🇪🇺","España":"🇪🇸","Colombia":"🇨🇴","Argentina":"🇦🇷","Brasil":"🇧🇷"};
+const millones=n=>(n/1e6).toLocaleString("es-CL",{maximumFractionDigits:1})+" M€";
+function barras(id,pares,f){const max=Math.max(1,...pares.map(p=>p[1]));$(id).replaceChildren(...pares.map(([k,v])=>{const d=el("div",null,"barra"),i=el("i");i.style.width=(100*v/max)+"%";d.append(el("span",k+" · "+f(v)),i);return d}))}
+const sumar=(l,k,v)=>{const m={};l.forEach(r=>{const c=k(r)||"Sin clasificar";m[c]=(m[c]||0)+v(r)});return Object.entries(m)};
+function pintar(){
+ const q=$("q").value.toLowerCase(),[a,b]=($("rango").value||"0-1e12").split("-").map(Number);
+ const marcados=k=>[...document.querySelectorAll("#f-"+k+" input:checked")].map(i=>i.value),paises=marcados("pais"),sectores=marcados("sector");
+ const l=datos.filter(r=>(!paises.length||paises.includes(r.pais))&&(!sectores.length||sectores.includes(r.sector))&&["autoridad","conducta"].every(k=>!$(k).value||r[k]===$(k).value)&&(!$("rango").value||(r.multa_eur>a&&r.multa_eur<=b))&&JSON.stringify(r).toLowerCase().includes(q));
+ $("total").textContent=l.length+" casos";
+ barras("g1",sumar(l.filter(r=>r.multa_eur),r=>r.fecha_publicacion.slice(0,7),r=>r.multa_eur||0).sort(),eur);
+ barras("g2",sumar(l,r=>r.conducta,()=>1).sort((x,y)=>y[1]-x[1]).slice(0,8),String);
+ barras("g3",sumar(l.filter(r=>r.sector),r=>r.sector,()=>1).sort((x,y)=>y[1]-x[1]),String);
+ $("lista").replaceChildren(...l.map(r=>{const c=el("details",null,"entrada"),sum=el("summary"),det=el("div",null,"detalle"),link=el("a",r.pais==="Chile"?"Buscar el fallo oficial"+(r.expediente?" · "+r.expediente:"")+" →":r.fuente_oficial===false?"Nota de prensa →":r.tipo==="Sentencia"?"Leer el fallo oficial →":"Fuente oficial →");
+  const monto=r.tipo==="Sentencia"?"Fallo":r.multa_eur?eur(r.multa_eur):r.multa_original?r.moneda+" "+r.multa_original.toLocaleString("es-CL"):r.sancion;
+  if(/^https:\/\//.test(r.url_fuente)){link.href=r.url_fuente;link.target="_blank";link.rel="noopener"}
+  if(esNuevo(r))sum.append(el("span","Nuevo","nuevo"));
+  sum.append(el("h2",r.titular||r.responsable));
+  if(r.contexto)sum.append(el("span",r.contexto,"resumen"));
+  const sanciona=r.tipo!=="Sentencia",q=el("span",null,"resumen");q.append(el("strong",sanciona?"Empresa. ":"Involucrado. "),r.parte||r.responsable,el("br"),el("strong",sanciona&&(r.multa_eur||r.multa_original)?"Multa. ":"Sanción. "),sanciona?monto:"Sin multa (sentencia)");if(r.causal)q.append(el("br"),el("strong",r.causal));sum.append(q);
+  const meta=el("span",[r.fecha_publicacion.split("-").reverse().join("-"),(BANDERA[r.pais]||"")+" "+r.pais+" · "+r.autoridad].join("  ·  ")+"  ·  ","meta");meta.append(el("span","Leer el caso","ver"));sum.append(meta);
+  det.append(el("p",r.responsable,"s"));
+  const bloque=(t,x)=>{if(x){det.append(el("h4",t),el("p",x))}};
+  if(!r.contexto)bloque("Qué pasó",r.hechos);bloque("Qué se resolvió",r.resumen);bloque("Análisis",r.analisis);
+  if((r.infracciones||[]).length){const u=el("ul");r.infracciones.forEach(x=>u.append(el("li",x)));det.append(el("h4",r.tipo==="Sentencia"?"Principios y obligaciones en juego":"Principios y obligaciones infringidos"),u)}
+  bloque("Por qué importa en Chile",r.relevancia_chile);if((r.relevancia_chile||"").includes("21.719"))det.append(el("p","La Ley 21.719 rige desde el 15 de octubre de 2027.","s"));
+  bloque("Normas",r.articulos);if(r.pais==="Chile"&&r.expediente)det.append(el("p","El buscador del Poder Judicial no permite enlace directo sin cuenta. Escribe el rol en Búsqueda avanzada.","s"));
+  if(/^https:\/\//.test(r.url_resolucion||"")){const p=el("p"),x=el("a","Leer la resolución completa ("+r.expediente+") →");x.href=r.url_resolucion;x.target="_blank";x.rel="noopener";p.append(x);det.append(p)}
+  if((r.fuentes_hechos||[]).length){const f=el("p",r.tipo==="Sentencia"?"Texto oficial: ":r.fuente_oficial?"Fuente oficial: ":"Fuentes secundarias: ","s");r.fuentes_hechos.forEach((u,i)=>{if(/^https:\/\//.test(u)){const x=el("a",new URL(u).hostname.replace("www.",""));x.href=u;x.target="_blank";x.rel="noopener";f.append(i?", ":"",x)}});det.append(f)}
+  const pie=el("div",null,"pie");pie.append(link);det.append(pie);
+  c.append(sum,det);return c}));
+ let ant="";$("lista").querySelectorAll(".entrada").forEach((e,i)=>{const g=esNuevo(l[i])?"Nuevo esta semana":new Date(l[i].fecha_publicacion+"T12:00").toLocaleDateString("es-CL",{month:"long",year:"numeric"}).replace(" de "," ");if(g!==ant){e.before(el("h3",g,"mes"));ant=g}});
+ if(!l.length)$("lista").append(el("p","No hay casos con esos filtros. Prueba con Limpiar filtros.","vacio"));
+}
+fetch("resoluciones.json").then(r=>r.json()).then(d=>{datos=d.resoluciones.sort((x,y)=>esNuevo(y)-esNuevo(x)||y.fecha_publicacion.localeCompare(x.fecha_publicacion));$("fecha").textContent=d.actualizado.split("-").reverse().join("-");
+ $("k1").textContent=datos.length;
+ const fs=datos.map(r=>r.fecha_publicacion).sort(),mes=f=>new Date(f+"T12:00").toLocaleDateString("es-CL",{month:"long",year:"numeric"}).replace(" de "," de "),h=new Date();h.setFullYear(h.getFullYear()-1);
+ $("origen").textContent="Una selección de casos publicados entre "+mes(fs[0])+" y "+mes(fs[fs.length-1])+". "+fs.filter(f=>new Date(f+"T12:00")>=h).length+" son del último año."+(!datos.some(r=>r.pais==="España")||datos.some(r=>r.pais==="España"&&r.multa_eur<1e6)?"":" De España se incluyen multas de más de un millón de euros.")+" Cada lunes se agregan los casos nuevos, arriba de la lista y con la etiqueta Nuevo.";
+ for(const k of ["pais","sector"]){const n={};datos.forEach(r=>{if(r[k])n[r[k]]=(n[r[k]]||0)+1});
+  $("f-"+k).append(...Object.keys(n).sort().map(v=>{const lab=el("label"),i=el("input");i.type="checkbox";i.value=v;lab.append(i,(k==="pais"?(BANDERA[v]||"")+" ":"")+v,el("span",String(n[v])));return lab}))}
+ for(const k of ["autoridad","conducta"]){const n={autoridad:"Toda autoridad",conducta:"Toda conducta"}[k];$(k).append(new Option(n,""),...[...new Set(datos.map(r=>r[k]).filter(Boolean))].sort().map(v=>new Option(v,v)))}
+ document.querySelectorAll("input,select").forEach(e=>e.oninput=pintar);
+ $("limpiar").onclick=()=>{document.querySelectorAll("input[type=checkbox]").forEach(i=>i.checked=false);["q","autoridad","conducta","rango"].forEach(i=>$(i).value="");pintar()};
+ pintar()}).catch(()=>$("total").textContent="No se pudo cargar la base.");
+</script></body></html>

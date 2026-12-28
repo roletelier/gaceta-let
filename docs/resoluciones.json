@@ -692,7 +692,8 @@
       ],
       "analisis": "La facultad de fiscalizar permitió acceder a datos identificados, pero traslada a quien los recibe el mismo deber de reserva. La fundamentación de la finalidad y de la necesidad sigue siendo la mejor defensa.",
       "contexto": "La Contraloría auditaba dos programas de salud sobre identidad de género y pidió la nómina identificada de las personas beneficiarias. El Ministerio de Salud objetó y el asunto llegó a los tribunales. Se discutió si el organismo fiscalizador podía recibir esos datos sensibles.",
-      "causal": "Sin infracción. Se admite comunicar datos sensibles a un fiscalizador con facultad legal y deber de reserva."
+      "causal": "Sin infracción. Se admite comunicar datos sensibles a un fiscalizador con facultad legal y deber de reserva.",
+      "sin_enlace": "Este fallo no se enlaza para proteger datos sensibles: el documento permite identificar a la persona que recurrió."
     },
     {
       "id": "CS-CL-registro-civil",

@@ -142,7 +142,7 @@ function pintar(){
   bloque("Normas",r.articulos);if(r.pais==="Chile"&&r.expediente)det.append(el("p",copia?"El PDF es una copia del fallo publicada por Diario Constitucional.":"El enlace abre el buscador general del Poder Judicial, no este fallo. Para verlo, entra a Búsqueda avanzada y escribe el rol.","s"));
   if(!copia&&/^https:\/\//.test(r.url_resolucion||"")){const p=el("p"),x=el("a","Leer la resolución completa ("+r.expediente+") →");x.href=r.url_resolucion;x.target="_blank";x.rel="noopener";p.append(x);det.append(p)}
   if(r.pais!=="Chile"&&(r.fuentes_hechos||[]).length){const f=el("p",r.tipo==="Sentencia"?"Texto oficial: ":r.fuente_oficial?"Fuente oficial: ":"Fuentes secundarias: ","s");r.fuentes_hechos.forEach((u,i)=>{if(/^https:\/\//.test(u)){const x=el("a",new URL(u).hostname.replace("www.",""));x.href=u;x.target="_blank";x.rel="noopener";f.append(i?", ":"",x)}});det.append(f)}
-  const pie=el("div",null,"pie");pie.append(link);det.append(pie);
+  if(r.sin_enlace)det.append(el("p",r.sin_enlace,"s"));else{const pie=el("div",null,"pie");pie.append(link);det.append(pie)}
   c.append(sum,det);return c}));
  let ant="";$("lista").querySelectorAll(".entrada").forEach((e,i)=>{const g=esNuevo(l[i])?"Nuevo esta semana":new Date(l[i].fecha_publicacion+"T12:00").toLocaleDateString("es-CL",{month:"long",year:"numeric"}).replace(" de "," ");if(g!==ant){e.before(el("h3",g,"mes"));ant=g}});
  if(!l.length)$("lista").append(el("p","No hay casos con esos filtros. Prueba con Limpiar filtros.","vacio"));

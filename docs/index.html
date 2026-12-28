@@ -92,6 +92,8 @@ if(LINKEDIN)document.querySelectorAll(".linkedin").forEach(e=>{e.href=LINKEDIN;e
 const $=id=>document.getElementById(id), eur=n=>n==null?"s/d":n.toLocaleString("es-CL")+" €";
 const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
 let datos=[];
+const GRUPOS=["Nuevo esta semana","Con enlace al fallo o resolución oficial","Sin enlace directo al fallo","Basados en fuentes secundarias"];
+const grupo=r=>esNuevo(r)?0:r.fuente_oficial!==true?3:r.pais==="Chile"&&!r.url_resolucion?2:1;
 const esNuevo=r=>!!r.agregada&&Date.now()-new Date(r.agregada+"T00:00")<7*864e5;
 const BANDERA={"Chile":"🇨🇱","Unión Europea":"🇪🇺","España":"🇪🇸","Colombia":"🇨🇴","Argentina":"🇦🇷","Brasil":"🇧🇷"};
 const millones=n=>(n/1e6).toLocaleString("es-CL",{maximumFractionDigits:1})+" M€";
@@ -144,10 +146,10 @@ function pintar(){
   if(r.pais!=="Chile"&&(r.fuentes_hechos||[]).length){const f=el("p",r.tipo==="Sentencia"?"Texto oficial: ":r.fuente_oficial?"Fuente oficial: ":"Fuentes secundarias: ","s");r.fuentes_hechos.forEach((u,i)=>{if(/^https:\/\//.test(u)){const x=el("a",new URL(u).hostname.replace("www.",""));x.href=u;x.target="_blank";x.rel="noopener";f.append(i?", ":"",x)}});det.append(f)}
   if(r.sin_enlace)det.append(el("p",r.sin_enlace,"s"));else{const pie=el("div",null,"pie");pie.append(link);det.append(pie)}
   c.append(sum,det);return c}));
- let ant="";$("lista").querySelectorAll(".entrada").forEach((e,i)=>{const g=esNuevo(l[i])?"Nuevo esta semana":new Date(l[i].fecha_publicacion+"T12:00").toLocaleDateString("es-CL",{month:"long",year:"numeric"}).replace(" de "," ");if(g!==ant){e.before(el("h3",g,"mes"));ant=g}});
+ let ant="";$("lista").querySelectorAll(".entrada").forEach((e,i)=>{const g=GRUPOS[grupo(l[i])];if(g!==ant){e.before(el("h3",g,"mes"));ant=g}});
  if(!l.length)$("lista").append(el("p","No hay casos con esos filtros. Prueba con Limpiar filtros.","vacio"));
 }
-fetch("resoluciones.json").then(r=>r.json()).then(d=>{datos=d.resoluciones.sort((x,y)=>esNuevo(y)-esNuevo(x)||y.fecha_publicacion.localeCompare(x.fecha_publicacion));$("fecha").textContent=d.actualizado.split("-").reverse().join("-");
+fetch("resoluciones.json").then(r=>r.json()).then(d=>{datos=d.resoluciones.sort((x,y)=>grupo(x)-grupo(y)||(x.pais==="Colombia")-(y.pais==="Colombia")||y.fecha_publicacion.localeCompare(x.fecha_publicacion));$("fecha").textContent=d.actualizado.split("-").reverse().join("-");
  $("k1").textContent=datos.length;
  const fs=datos.map(r=>r.fecha_publicacion).sort(),mes=f=>new Date(f+"T12:00").toLocaleDateString("es-CL",{month:"long",year:"numeric"}).replace(" de "," de "),h=new Date();h.setFullYear(h.getFullYear()-1);
  $("origen").textContent="Una selección de casos publicados entre "+mes(fs[0])+" y "+mes(fs[fs.length-1])+". "+fs.filter(f=>new Date(f+"T12:00")>=h).length+" son del último año."+(!datos.some(r=>r.pais==="España")||datos.some(r=>r.pais==="España"&&r.multa_eur<1e6)?"":" De España se incluyen multas de más de un millón de euros.")+" Cada lunes se agregan los casos nuevos, arriba de la lista y con la etiqueta Nuevo.";

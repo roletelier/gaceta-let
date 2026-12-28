@@ -50,7 +50,7 @@ footer{margin-top:56px;border-top:1px solid var(--linea);padding-top:20px;paddin
 </div></header>
 <div class="ancho pagina">
 <main>
-<input id="q" type="search" placeholder="Buscar por empresa, tema, artículo o rol" aria-label="Buscar">
+<input id="q" type="search" placeholder="Buscar por empresa, tema, artículo, rol o número de asunto" aria-label="Buscar">
 <fieldset id="f-pais"><legend>País</legend></fieldset>
 <details class="mas"><summary>Más filtros</summary>
 <fieldset id="f-sector"><legend>Sector</legend></fieldset>
@@ -59,13 +59,12 @@ footer{margin-top:56px;border-top:1px solid var(--linea);padding-top:20px;paddin
 </details>
 <div class="barrafiltros"><span id="total" aria-live="polite"></span><button id="limpiar" type="button">Limpiar filtros</button></div>
 <p class="origen" id="origen"></p>
-<p><a href="#buscador">Ir al buscador de fallos del Tribunal de la UE ↓</a></p>
 <h2 id="t-dest">Casos destacados</h2>
 <div id="lista"></div>
-<section id="buscador">
-<h2>Buscador · Tribunal de Justicia de la UE, 2025 y 2026</h2>
+<section id="buscador" hidden>
+<h2>Más fallos del Tribunal de Justicia de la UE</h2>
 <p class="s" id="t-info">Cargando…</p>
-<p class="s">Escribe arriba un tema, un artículo o un número de asunto. Las materias son las de la ficha oficial, sin análisis propio. Fuente: Oficina de Publicaciones de la Unión Europea, © Unión Europea.</p>
+<p class="s">Las materias son las de la ficha oficial, sin análisis propio. Fuente: Oficina de Publicaciones de la Unión Europea, © Unión Europea.</p>
 <div id="tjue"></div>
 </section>
 <details class="mas estad"><summary>Ver estadísticas</summary>
@@ -105,7 +104,8 @@ function pintarTjue(){
  const fuera=(p.length&&!p.includes("Unión Europea"))||marc("sector").length||($("autoridad").value&&$("autoridad").value!=="TJUE")||$("conducta").value||$("rango").value;
  $("buscador").hidden=!!fuera;
  const l=fallos.filter(r=>plano([r.asunto,r.tribunal,r.fecha,r.fecha.split("-").reverse().join("-"),...r.materias,...r.articulos].join(" ")).includes(q));
- $("t-info").textContent=l.length+" de "+fallos.length+" fallos";
+ $("t-info").textContent=l.length?l.length+(l.length===1?" fallo encontrado":" fallos encontrados"):"No hay fallos europeos con esa búsqueda.";
+ if(!q)$("buscador").hidden=true; // el archivo solo aparece cuando alguien busca
  $("tjue").replaceChildren(...l.map(r=>{const c=el("details",null,"entrada"),sum=el("summary"),det=el("div",null,"detalle");
   sum.append(el("h2",r.asunto+" · "+(r.materias[1]||r.materias[0]||"Protección de datos")));
   const meta=el("span",r.fecha.split("-").reverse().join("-")+"  ·  "+r.tribunal+(datos.some(d=>d.pais==="Unión Europea"&&d.url_fuente.endsWith(r.celex))?"  ·  Comentado en destacados":"")+"  ·  ","meta");meta.append(el("span","Ver materias","ver"));sum.append(meta);

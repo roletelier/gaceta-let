@@ -59,7 +59,15 @@ footer{margin-top:56px;border-top:1px solid var(--linea);padding-top:20px;paddin
 </details>
 <div class="barrafiltros"><span id="total" aria-live="polite"></span><button id="limpiar" type="button">Limpiar filtros</button></div>
 <p class="origen" id="origen"></p>
+<p><a href="#buscador">Ir al buscador de fallos del Tribunal de la UE ↓</a></p>
+<h2 id="t-dest">Casos destacados</h2>
 <div id="lista"></div>
+<section id="buscador">
+<h2>Buscador · Tribunal de Justicia de la UE, 2025 y 2026</h2>
+<p class="s" id="t-info">Cargando…</p>
+<p class="s">Escribe arriba un tema, un artículo o un número de asunto. Las materias son las de la ficha oficial, sin análisis propio. Fuente: Oficina de Publicaciones de la Unión Europea, © Unión Europea.</p>
+<div id="tjue"></div>
+</section>
 <details class="mas estad"><summary>Ver estadísticas</summary>
 <section class="panel"><h3>Multas por mes de publicación</h3><div id="g1"></div></section>
 <section class="panel"><h3>Conductas más sancionadas</h3><div id="g2"></div></section><section class="panel"><h3>Sectores</h3><div id="g3"></div></section>
@@ -89,10 +97,28 @@ const BANDERA={"Chile":"🇨🇱","Unión Europea":"🇪🇺","España":"🇪�
 const millones=n=>(n/1e6).toLocaleString("es-CL",{maximumFractionDigits:1})+" M€";
 function barras(id,pares,f){const max=Math.max(1,...pares.map(p=>p[1]));$(id).replaceChildren(...pares.map(([k,v])=>{const d=el("div",null,"barra"),i=el("i");i.style.width=(100*v/max)+"%";d.append(el("span",k+" · "+f(v)),i);return d}))}
 const sumar=(l,k,v)=>{const m={};l.forEach(r=>{const c=k(r)||"Sin clasificar";m[c]=(m[c]||0)+v(r)});return Object.entries(m)};
+const plano=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+let fallos=[];
+function pintarTjue(){
+ const q=plano($("q").value.trim()),marc=k=>[...document.querySelectorAll("#f-"+k+" input:checked")].map(i=>i.value),p=marc("pais");
+ // los filtros de sector, conducta y multa solo existen en los destacados
+ const fuera=(p.length&&!p.includes("Unión Europea"))||marc("sector").length||($("autoridad").value&&$("autoridad").value!=="TJUE")||$("conducta").value||$("rango").value;
+ $("buscador").hidden=!!fuera;
+ const l=fallos.filter(r=>plano([r.asunto,r.tribunal,r.fecha,r.fecha.split("-").reverse().join("-"),...r.materias,...r.articulos].join(" ")).includes(q));
+ $("t-info").textContent=l.length+" de "+fallos.length+" fallos";
+ $("tjue").replaceChildren(...l.map(r=>{const c=el("details",null,"entrada"),sum=el("summary"),det=el("div",null,"detalle");
+  sum.append(el("h2",r.asunto+" · "+(r.materias[1]||r.materias[0]||"Protección de datos")));
+  const meta=el("span",r.fecha.split("-").reverse().join("-")+"  ·  "+r.tribunal+(datos.some(d=>d.pais==="Unión Europea"&&d.url_fuente.endsWith(r.celex))?"  ·  Comentado en destacados":"")+"  ·  ","meta");meta.append(el("span","Ver materias","ver"));sum.append(meta);
+  const lista=(t,x)=>{if(x.length){const u=el("ul");x.forEach(v=>u.append(el("li",v)));det.append(el("h4",t),u)}};
+  lista("Materias",r.materias);lista("Artículos",r.articulos);
+  const a=el("a","Leer el fallo oficial →");if(/^https:\/\//.test(r.url)){a.href=r.url;a.target="_blank";a.rel="noopener"}const pie=el("div",null,"pie");pie.append(a);det.append(pie);
+  c.append(sum,det);return c}));
+}
 function pintar(){
- const q=$("q").value.toLowerCase(),[a,b]=($("rango").value||"0-1e12").split("-").map(Number);
+ pintarTjue();
+ const q=plano($("q").value),[a,b]=($("rango").value||"0-1e12").split("-").map(Number);
  const marcados=k=>[...document.querySelectorAll("#f-"+k+" input:checked")].map(i=>i.value),paises=marcados("pais"),sectores=marcados("sector");
- const l=datos.filter(r=>(!paises.length||paises.includes(r.pais))&&(!sectores.length||sectores.includes(r.sector))&&["autoridad","conducta"].every(k=>!$(k).value||r[k]===$(k).value)&&(!$("rango").value||(r.multa_eur>a&&r.multa_eur<=b))&&JSON.stringify(r).toLowerCase().includes(q));
+ const l=datos.filter(r=>(!paises.length||paises.includes(r.pais))&&(!sectores.length||sectores.includes(r.sector))&&["autoridad","conducta"].every(k=>!$(k).value||r[k]===$(k).value)&&(!$("rango").value||(r.multa_eur>a&&r.multa_eur<=b))&&plano(JSON.stringify(r)).includes(q));
  $("total").textContent=l.length+" casos";
  barras("g1",sumar(l.filter(r=>r.multa_eur),r=>r.fecha_publicacion.slice(0,7),r=>r.multa_eur||0).sort(),eur);
  barras("g2",sumar(l,r=>r.conducta,()=>1).sort((x,y)=>y[1]-x[1]).slice(0,8),String);
@@ -127,5 +153,6 @@ fetch("resoluciones.json").then(r=>r.json()).then(d=>{datos=d.resoluciones.sort(
  for(const k of ["autoridad","conducta"]){const n={autoridad:"Toda autoridad",conducta:"Toda conducta"}[k];$(k).append(new Option(n,""),...[...new Set(datos.map(r=>r[k]).filter(Boolean))].sort().map(v=>new Option(v,v)))}
  document.querySelectorAll("input,select").forEach(e=>e.oninput=pintar);
  $("limpiar").onclick=()=>{document.querySelectorAll("input[type=checkbox]").forEach(i=>i.checked=false);["q","autoridad","conducta","rango"].forEach(i=>$(i).value="");pintar()};
- pintar()}).catch(()=>$("total").textContent="No se pudo cargar la base.");
+ pintar();
+ fetch("tjue.json").then(r=>r.json()).then(t=>{fallos=t.fallos;pintarTjue()}).catch(()=>$("t-info").textContent="No se pudo cargar el buscador.")}).catch(()=>$("total").textContent="No se pudo cargar la base.");
 </script></body></html>

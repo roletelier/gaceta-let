@@ -1,0 +1,868 @@
+{
+ "actualizado": "2026-12-28",
+ "fallos": [
+  {
+   "celex": "62025CJ0227",
+   "asunto": "C-227/25",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2026-12-10",
+   "materias": [
+    "Recurso de casación",
+    "Función pública",
+    "Recurso de indemnización",
+    "Responsabilidad extracontractual de la Unión Europea",
+    "Incumplimiento por parte de una institución u organismo de la Unión de su obligación de protección de los datos personales",
+    "Litigio que tiene su origen en la relación de empleo que vincula al funcionario o agente con una institución de la Unión",
+    "Vías de recurso",
+    "Estatuto de los Funcionarios de la Unión Europea"
+   ],
+   "articulos": [
+    "Artículos 268 TFUE y 340 TFUE, párrafo segundo",
+    "Artículo 270 TFUE",
+    "Artículos 40, 42 ter, 55 bis, 90 y 91"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62025CJ0227"
+  },
+  {
+   "celex": "62023CJ0698",
+   "asunto": "C-698/23",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2026-11-17",
+   "materias": [
+    "Recurso de casación",
+    "Derecho institucional",
+    "Cooperación policial",
+    "Tratamiento de datos personales por la Agencia de la Unión Europea para la Cooperación Policial (Europol)",
+    "Supervisor Europeo de Protección de Datos (SEPD)",
+    "Resolución del SEPD sobre los tratamientos de datos por Europol",
+    "Modificación del Reglamento 2016/794 por el Reglamento (UE) 2022/991",
+    "Disposiciones transitorias en relación con dichos tratamientos"
+   ],
+   "articulos": [
+    "Artículo 263 TFUE, párrafo cuarto"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023CJ0698"
+  },
+  {
+   "celex": "62025CJ0205",
+   "asunto": "C-205/25",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2026-11-05",
+   "materias": [
+    "Aproximación de las legislaciones",
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de esos datos",
+    "Datos contenidos en el expediente de una autoridad de control que interviene en un procedimiento de reclamación",
+    "Conceptos de “responsable del tratamiento” y de “autoridad de control”",
+    "Derecho de acceso del interesado",
+    "Limitaciones",
+    "Derecho a presentar una reclamación ante una autoridad de control",
+    "Normativa nacional que excluye todo acceso a los expedientes y a los ficheros de la autoridad de control"
+   ],
+   "articulos": [
+    "Artículo 4, puntos 7 y 21",
+    "Artículo 15",
+    "Artículo 23",
+    "Artículo 77"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62025CJ0205"
+  },
+  {
+   "celex": "62024CJ0468",
+   "asunto": "C-468/24",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2026-11-05",
+   "materias": [
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales",
+    "Concepto de “equipo terminal”",
+    "Energía",
+    "Suministro de electricidad",
+    "Instrumentos de medida",
+    "Contadores inteligentes",
+    "Cliente final que no quiere que se instale un contador de este tipo",
+    "Seguridad de los datos transmitidos por los contadores inteligentes"
+   ],
+   "articulos": [
+    "Artículo 5, apartado 3",
+    "Artículo 2, apartado 1",
+    "Artículo 22"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62024CJ0468"
+  },
+  {
+   "celex": "62024CJ0798",
+   "asunto": "C-798/24",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2026-09-03",
+   "materias": [
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales",
+    "Principios relativos al tratamiento de datos personales",
+    "Licitud del tratamiento",
+    "Derecho de sociedades",
+    "Actos e indicaciones que deben ser publicados",
+    "Concepto de “personas que participan en la administración, la vigilancia o el control de una sociedad”",
+    "Puesta a disposición del público de datos personales relativos a los accionistas de sociedades anónimas",
+    "Accionistas minoritarios"
+   ],
+   "articulos": [
+    "Artículo 5",
+    "Artículo 6",
+    "Artículo 14"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62024CJ0798"
+  },
+  {
+   "celex": "62023CJ0258",
+   "asunto": "C-258/23",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2026-07-16",
+   "materias": [
+    "Competencia",
+    "Prácticas colusorias",
+    "Abuso de posición dominante",
+    "Aplicación por las autoridades nacionales de competencia",
+    "Decisión de una autoridad nacional de competencia por la que se ordena una inspección",
+    "Registro en los locales de las empresas afectadas",
+    "Incautación de documentos profesionales resultantes de comunicaciones mediante correo electrónico",
+    "Orden emitida por el Ministerio Fiscal"
+   ],
+   "articulos": [
+    "Artículos 101 TFUE y 102 TFUE",
+    "Artículos 7 y 8 de la Carta de los Derechos Fundamentales de la Unión Europea"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023CJ0258"
+  },
+  {
+   "celex": "62023CJ0209",
+   "asunto": "C-209/23",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2026-07-16",
+   "materias": [
+    "Mercado interior",
+    "Competencia",
+    "Fútbol profesional",
+    "Normativa de la Fédération Internationale de Football Association (FIFA) sobre los agentes",
+    "Normas sobre la remuneración de los agentes, la licencia de agente, la representación múltiple, los “contactos”, y sobre la comunicación de determinada información a la FIFA, a los demás agentes, a los clubes y a los jugadores",
+    "Prohibición de las prácticas colusorias",
+    "Acuerdos entre empresas, decisiones de asociaciones de empresas y prácticas concertadas",
+    "Restricciones a la competencia"
+   ],
+   "articulos": [
+    "Artículo 101 TFUE, apartado 1",
+    "Artículo 102 TFUE",
+    "Artículo 56 TFUE",
+    "Artículo 6, apartado 1, párrafo primero, letra f)"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023CJ0209"
+  },
+  {
+   "celex": "62024CJ0474",
+   "asunto": "C-474/24",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2026-07-14",
+   "materias": [
+    "Remisión prejudicial",
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales",
+    "Ámbito de aplicación material",
+    "Principios relativos al tratamiento y licitud del tratamiento",
+    "Concepto de “datos relativos a la salud”",
+    "Concepto de “datos personales relativos a condenas e infracciones penales”",
+    "Lucha contra el dopaje en el ámbito del deporte",
+    "Publicación en línea del nombre de una persona que ha infringido las normas antidopaje, de la duración de su prohibición de participar en acontecimientos deportivos y de los motivos de dicha prohibición"
+   ],
+   "articulos": [
+    "Artículo 2",
+    "Artículos 5 y 6",
+    "Artículo 9",
+    "Artículo 10",
+    "Artículo 77"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62024CJ0474"
+  },
+  {
+   "celex": "62024CJ0199",
+   "asunto": "C-199/24",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2026-07-09",
+   "materias": [
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales",
+    "Ámbito de aplicación",
+    "Puesta a disposición del público, en línea y a cambio de una contraprestación económica, de información sobre sentencias penales condenatorias",
+    "Conciliación del derecho a la protección de los datos personales con el derecho a la libertad de expresión y de información",
+    "Derecho a la tutela judicial efectiva",
+    "Alcance",
+    "Concepto de tratamiento de datos personales realizado con “fines periodísticos”"
+   ],
+   "articulos": [
+    "Artículo 79",
+    "Artículo 85"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62024CJ0199"
+  },
+  {
+   "celex": "62024CJ0484",
+   "asunto": "C-484/24",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2026-06-18",
+   "materias": [
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales",
+    "Limitación del plazo de conservación",
+    "Licitud, en relación con un contrato laboral, del tratamiento de dichos datos en el marco de un procedimiento judicial",
+    "Inexistencia de la obligación de suprimir esos datos cuando el tratamiento sea necesario para la formulación, el ejercicio o la defensa de reclamaciones",
+    "Datos obtenidos por el empresario para demostrar un incumplimiento grave de sus obligaciones por parte del empleado",
+    "Utilización de pruebas obtenidas ilegalmente"
+   ],
+   "articulos": [
+    "Artículo 5, apartado 1, letra e)",
+    "Artículo 6, apartado 1, párrafo primero, letra e)",
+    "Artículo 17, apartado 3, letra e)"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62024CJ0484"
+  },
+  {
+   "celex": "62024CJ0414",
+   "asunto": "C-414/24",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2026-06-18",
+   "materias": [
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales",
+    "Vías de recurso",
+    "Ejercicio paralelo",
+    "Articulación entre la presentación de una reclamación ante una autoridad nacional de control y el ejercicio de una acción judicial",
+    "Riesgo de resoluciones contradictorias",
+    "Principio de tutela judicial efectiva",
+    "Autonomía procesal de los Estados miembros",
+    "Principio de efectividad"
+   ],
+   "articulos": [
+    "Artículos 77 y 79"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62024CJ0414"
+  },
+  {
+   "celex": "62024CJ0312",
+   "asunto": "C-312/24",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2026-06-04",
+   "materias": [
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales en materia penal",
+    "Ámbitos de aplicación",
+    "Tratamiento de los datos recogidos durante una investigación dirigida contra un policía como sospechoso de una infracción penal",
+    "Registro de los datos relativos a esta investigación en el expediente personal del policía",
+    "Licitud del tratamiento",
+    "Tratamiento necesario para el cumplimiento de una obligación legal",
+    "Base jurídica del tratamiento",
+    "Derecho de supresión"
+   ],
+   "articulos": [
+    "Artículo 6, apartados 1, párrafo primero, letra c), y 3, de este Reglamento",
+    "Artículo 17 de dicho Reglamento"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62024CJ0312"
+  },
+  {
+   "celex": "62024CJ0684",
+   "asunto": "C-684/24",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2026-05-21",
+   "materias": [
+    "Prevención de la utilización del sistema financiero para el blanqueo de capitales o la financiación del terrorismo",
+    "Concepto de instrumentos jurídicos que presentan “una estructura o funciones análogas a las de los fideicomisos (del tipo ‘trust’)”",
+    "Mandatos fiduciarios celebrados por sociedades fiduciarias italianas (mandato fiduciario)",
+    "Acceso de personas con un interés legítimo a la información sobre la titularidad real",
+    "Validez",
+    "Respeto de la vida privada y familiar",
+    "Protección de los datos personales",
+    "Principio de seguridad jurídica"
+   ],
+   "articulos": [
+    "Artículo 31",
+    "Artículos 7 y 8 de la Carta de los Derechos Fundamentales de la Unión Europea"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62024CJ0684"
+  },
+  {
+   "celex": "62025TJ0030",
+   "asunto": "T-30/25",
+   "tribunal": "Tribunal General",
+   "fecha": "2026-04-29",
+   "materias": [
+    "Función Pública",
+    "Funcionarios",
+    "Calificación",
+    "Ejercicio de calificación 2022",
+    "Informe de calificación",
+    "Imparcialidad",
+    "Deber de asistencia y protección",
+    "Protección de datos personales"
+   ],
+   "articulos": [
+    "Artículo 43 del Estatuto"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62025TJ0030"
+  },
+  {
+   "celex": "62024TJ0084",
+   "asunto": "T-84/24",
+   "tribunal": "Tribunal General",
+   "fecha": "2026-04-22",
+   "materias": [
+    "Tratamiento de datos personales",
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales por las instituciones, órganos y organismos de la Unión",
+    "Documentos relativos a procedimientos de asistencia y de alerta",
+    "Denegación de acceso",
+    "Solicitud de revisión",
+    "Recurso de anulación",
+    "Inexistencia de hechos nuevos y sustanciales",
+    "Inadmisibilidad"
+   ],
+   "articulos": [],
+   "url": "https://publications.europa.eu/resource/celex/62024TJ0084"
+  },
+  {
+   "celex": "62022CJ0769",
+   "asunto": "C-769/22",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2026-04-21",
+   "materias": [
+    "Incumplimiento de Estado",
+    "Legislación nacional que introduce restricciones en relación con la desviación de la identidad propia del sexo correspondiente al nacimiento, el cambio de sexo o la homosexualidad para proteger a los menores",
+    "Restricciones a la educación sexual",
+    "Principio de no discriminación",
+    "Valores de la Unión Europea consagrados en el artículo 2 TUE",
+    "Invocación de una violación de estos valores en un recurso por incumplimiento",
+    "Protección de datos personales"
+   ],
+   "articulos": [
+    "Artículo 258 TFUE",
+    "Artículos 1, 7, 11 y 21 de la Carta de los Derechos Fundamentales de la Unión Europea"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62022CJ0769"
+  },
+  {
+   "celex": "62024CJ0526",
+   "asunto": "C-526/24",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2026-03-19",
+   "materias": [
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales",
+    "Derecho de acceso del interesado a los datos personales que le conciernen",
+    "Derecho del responsable del tratamiento a negarse a dar curso a la solicitud de acceso",
+    "Carácter excesivo de la solicitud",
+    "Abuso de derecho",
+    "Primera solicitud de acceso",
+    "Derecho a indemnización y responsabilidad",
+    "Acción basada en la vulneración del derecho de acceso"
+   ],
+   "articulos": [
+    "Artículo 12, apartado 5",
+    "Artículo 15, apartado 1",
+    "Artículo 82, apartado 1"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62024CJ0526"
+  },
+  {
+   "celex": "62024CJ0371",
+   "asunto": "C-371/24",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2026-03-19",
+   "materias": [
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales para fines de lucha contra las infracciones penales",
+    "Tratamiento de categorías especiales de datos personales",
+    "Recogida de datos biométricos",
+    "Toma de huellas dactilares y de fotografías",
+    "Persona respecto de la cual existen una o varias razones plausibles para sospechar que ha cometido o tratado de cometer un delito",
+    "Carácter estrictamente necesario",
+    "Facultad de apreciación",
+    "Obligación de motivación"
+   ],
+   "articulos": [
+    "Artículo 10"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62024CJ0371"
+  },
+  {
+   "celex": "62024TJ0167",
+   "asunto": "T-167/24",
+   "tribunal": "Tribunal General",
+   "fecha": "2026-02-25",
+   "materias": [
+    "Responsabilidad extracontractual",
+    "Cooperación de las fuerzas policiales y otros servicios con funciones de policía de los Estados miembros",
+    "Supuesto tratamiento ilícito de datos personales",
+    "Incumplimiento de los requisitos de forma",
+    "Inadmisibilidad parcial",
+    "Responsabilidad solidaria de Europol y de los Estados miembros por tratamientos ilícitos de datos",
+    "Inexistencia de daño moral sufrido por hechos de Europol"
+   ],
+   "articulos": [
+    "Artículo 76, letra d), del Reglamento de Procedimiento",
+    "Artículo 50 del Reglamento (UE) 2016/794"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62024TJ0167"
+  },
+  {
+   "celex": "62023TJ1180",
+   "asunto": "T-1180/23",
+   "tribunal": "Tribunal General",
+   "fecha": "2026-02-25",
+   "materias": [
+    "Cooperación de las fuerzas policiales y otros servicios con funciones de policía de los Estados miembros",
+    "Servicio de comunicaciones cifradas Sky ECC",
+    "Supuestos tratamientos ilícitos de datos personales",
+    "Recurso de anulación",
+    "Acto no recurrible",
+    "Acto de trámite",
+    "Admisibilidad",
+    "Tratamiento de datos personales por parte de los Estados miembros y transferencia de los mismos a Europol"
+   ],
+   "articulos": [
+    "Artículo 50 del Reglamento (UE) 2016/794",
+    "Artículos 71, 72, 89, 91 y 92 del Reglamento (UE) 2018/1725"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023TJ1180"
+  },
+  {
+   "celex": "62023CJ0097",
+   "asunto": "C-97/23",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2026-02-10",
+   "materias": [
+    "Recurso de casación",
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales",
+    "Mecanismo de coherencia",
+    "Resolución de conflictos por el Comité Europeo de Protección de Datos",
+    "Decisión vinculante",
+    "Recurso de anulación",
+    "Acto impugnable",
+    "Requisito de que la medida objeto de recurso afecte directamente al demandante"
+   ],
+   "articulos": [
+    "Artículo 63",
+    "Artículo 65",
+    "Artículo 263 TFUE, párrafo primero",
+    "Artículo 263 TFUE, párrafo cuarto"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023CJ0097"
+  },
+  {
+   "celex": "62024CJ0422",
+   "asunto": "C-422/24",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2025-12-18",
+   "materias": [
+    "Protección de datos personales",
+    "Ámbito de aplicación",
+    "Datos personales obtenidos mediante las cámaras corporales que llevan los revisores del transporte público",
+    "Base jurídica de la obligación de información al interesado que recae en el responsable del tratamiento"
+   ],
+   "articulos": [
+    "Artículos 13 y 14"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62024CJ0422"
+  },
+  {
+   "celex": "62023CJ0492",
+   "asunto": "C-492/23",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2025-12-02",
+   "materias": [
+    "Protección de datos personales",
+    "Concepto de “responsable del tratamiento” o “responsable”",
+    "Responsabilidad del operador de un mercado en línea por la publicación de los datos personales contenidos en anuncios colocados en su mercado en línea por usuarios anunciantes",
+    "Principio de responsabilidad",
+    "Corresponsabilidad con esos usuarios anunciantes",
+    "Anuncios que contienen datos sensibles",
+    "Licitud del tratamiento",
+    "Consentimiento"
+   ],
+   "articulos": [
+    "Artículo 4, punto 7",
+    "Artículo 5, apartado 2",
+    "Artículo 26",
+    "Artículo 9, apartados 1 y 2, letra a)",
+    "Artículos 24, 25 y 32",
+    "Artículos 12 a 15"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023CJ0492"
+  },
+  {
+   "celex": "62023CJ0057",
+   "asunto": "C-57/23",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2025-11-20",
+   "materias": [
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales por parte de las autoridades competentes para fines de prevención, investigación, detección o enjuiciamiento de infracciones penales o de ejecución de sanciones penales, y libre circulación de dichos datos",
+    "Minimización del tratamiento de datos",
+    "Limitación de la conservación de datos personales",
+    "Recogida y conservación de datos biométricos y genéticos",
+    "Estricta necesidad",
+    "Obligación de distinguir entre los datos personales de diferentes categorías de personas",
+    "Legislación nacional que prevé la recogida de datos biométricos y genéticos de cualquier persona sospechosa o acusada de haber cometido un delito doloso",
+    "Plazos apropiados para la supresión de dichos datos o para la revisión periódica de la necesidad de su conservación"
+   ],
+   "articulos": [
+    "Artículo 4, apartado 1, letras c) y e)",
+    "Artículo 10",
+    "Artículo 6, letra a)",
+    "Artículo 5",
+    "Artículo 8, apartado 2"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023CJ0057"
+  },
+  {
+   "celex": "62023CJ0654",
+   "asunto": "C-654/23",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2025-11-13",
+   "materias": [
+    "Tratamiento de los datos personales y protección de la intimidad en el sector de las comunicaciones electrónicas",
+    "Comunicaciones no solicitadas",
+    "Concepto de comunicación efectuada “con fines de venta directa”",
+    "Obtención de señas electrónicas “en el contexto de la venta de un producto o de un servicio”",
+    "Inscripción en una plataforma en línea que da acceso a contenidos adicionales",
+    "Envío por correo electrónico de un boletín informativo diario",
+    "Licitud del tratamiento",
+    "Relación con la Directiva 2002/58"
+   ],
+   "articulos": [
+    "Artículo 13, apartados 1 y 2",
+    "Artículo 6",
+    "Artículo 95"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023CJ0654"
+  },
+  {
+   "celex": "62023CJ0655",
+   "asunto": "C-655/23",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2025-09-04",
+   "materias": [
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales",
+    "Derechos del interesado",
+    "Derecho a la supresión de los datos",
+    "Derecho a la limitación del tratamiento",
+    "Derecho a la tutela judicial efectiva",
+    "Tratamiento ilícito de datos personales",
+    "Recurso con la pretensión de que se ordene al responsable del tratamiento abstenerse de realizar en el futuro cualquier nuevo tratamiento ilícito",
+    "Fundamento"
+   ],
+   "articulos": [
+    "Artículo 17",
+    "Artículo 18",
+    "Artículo 79",
+    "Artículo 82, apartado 1"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023CJ0655"
+  },
+  {
+   "celex": "62023CJ0413",
+   "asunto": "C-413/23",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2025-09-04",
+   "materias": [
+    "Recurso de casación",
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales",
+    "Procedimiento de compensación a los accionistas y acreedores a raíz de la resolución de una entidad de crédito",
+    "Decisión del Supervisor Europeo de Protección de Datos por la que se constata el incumplimiento por la Junta Única de Resolución de sus obligaciones en materia de tratamiento de datos personales",
+    "Obligación de información al interesado",
+    "Transmisión de datos seudonimizados a un tercero",
+    "Concepto de “datos personales”",
+    "Concepto de “seudonimización”"
+   ],
+   "articulos": [
+    "Artículo 15, apartado 1, letra d)",
+    "Artículo 3, punto 1",
+    "Artículo 3, punto 6"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023CJ0413"
+  },
+  {
+   "celex": "62023TJ0553",
+   "asunto": "T-553/23",
+   "tribunal": "Tribunal General",
+   "fecha": "2025-09-03",
+   "materias": [
+    "Transferencia de datos personales a los Estados Unidos",
+    "Decisión de Ejecución de la Comisión mediante la que se constata un nivel de protección adecuado de los datos personales garantizado por los Estados Unidos",
+    "Derecho a la tutela judicial efectiva",
+    "Derecho a la vida privada y familiar",
+    "Decisiones basadas únicamente en el tratamiento automatizado de los datos personales",
+    "Seguridad del tratamiento de los datos personales"
+   ],
+   "articulos": [],
+   "url": "https://publications.europa.eu/resource/celex/62023TJ0553"
+  },
+  {
+   "celex": "62023TJ0183",
+   "asunto": "T-183/23",
+   "tribunal": "Tribunal General",
+   "fecha": "2025-07-16",
+   "materias": [
+    "Protección de datos personales",
+    "Reclamación contra el responsable del tratamiento de los datos personales de los usuarios de una red social en línea en la Unión Europea",
+    "Decisión vinculante del Comité Europeo de Protección de Datos",
+    "Solicitud del reclamante de acceso al expediente preparatorio de la decisión vinculante",
+    "Denegación de acceso",
+    "Recurso de anulación",
+    "Acto recurrible",
+    "Admisibilidad"
+   ],
+   "articulos": [
+    "Artículo 65, apartado 1, letra a), del Reglamento (UE) 2016/679",
+    "Artículo 41, apartado 2, letra b), de la Carta de los Derechos Fundamentales de la Unión Europea"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023TJ0183"
+  },
+  {
+   "celex": "62023CJ0529",
+   "asunto": "C-529/23",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2025-07-03",
+   "materias": [
+    "Recurso de casación",
+    "Derecho institucional",
+    "Parlamento Europeo",
+    "Normativa relativa a los gastos y dietas de los diputados al Parlamento",
+    "Dietas de asistencia parlamentaria",
+    "Recuperación de cantidades indebidamente pagadas",
+    "Derecho a ser oído",
+    "Derecho de acceso al expediente"
+   ],
+   "articulos": [
+    "Artículo 41, apartado 2, de la Carta de los Derechos Fundamentales de la Unión Europea",
+    "Artículo 9",
+    "Artículo 26 del Estatuto de los Funcionarios de la Unión Europea"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023CJ0529"
+  },
+  {
+   "celex": "62024TJ0235",
+   "asunto": "T-235/24",
+   "tribunal": "Tribunal General",
+   "fecha": "2025-06-18",
+   "materias": [
+    "Acceso a los documentos",
+    "Documentos relativos a una reunión entre la vicepresidenta de la Comisión Europea y el presidente del Tribunal Constitucional esloveno",
+    "Denegación parcial de acceso",
+    "Excepción relativa a la protección de los datos personales",
+    "Excepción relativa a la protección del proceso de toma de decisiones",
+    "Interés público superior",
+    "Respeto de los plazos",
+    "Desviación de poder"
+   ],
+   "articulos": [],
+   "url": "https://publications.europa.eu/resource/celex/62024TJ0235"
+  },
+  {
+   "celex": "62023CJ0313",
+   "asunto": "C-313/23",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2025-04-30",
+   "materias": [
+    "Estado de Derecho",
+    "Independencia judicial",
+    "Tutela judicial efectiva en los ámbitos cubiertos por el Derecho de la Unión",
+    "Órgano judicial competente para proponer la apertura de procedimientos disciplinarios sancionadores contra los jueces y fiscales",
+    "Mantenimiento de los miembros del órgano judicial en el cargo tras la finalización de sus mandatos",
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales",
+    "Seguridad de los datos",
+    "Acceso de un órgano judicial a los datos relativos a las cuentas bancarias de los jueces y fiscales y de los miembros de sus familias"
+   ],
+   "articulos": [
+    "Artículo 19 TUE, apartado 1, párrafo segundo",
+    "Artículo 4, punto 7",
+    "Artículo 51"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023CJ0313"
+  },
+  {
+   "celex": "62023CJ0710",
+   "asunto": "C-710/23",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2025-04-03",
+   "materias": [
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales",
+    "Definiciones",
+    "Licitud del tratamiento",
+    "Acceso del público a documentos oficiales",
+    "Datos relativos al representante de una persona jurídica",
+    "Jurisprudencia de un órgano jurisdiccional nacional que impone la obligación de informar y consultar a la persona interesada antes de comunicar documentos oficiales que contengan tales datos"
+   ],
+   "articulos": [
+    "Artículo 4",
+    "Artículo 6",
+    "Artículo 86"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023CJ0710"
+  },
+  {
+   "celex": "62023CJ0247",
+   "asunto": "C-247/23",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2025-03-13",
+   "materias": [
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales",
+    "Principio de exactitud",
+    "Derecho de rectificación",
+    "Limitaciones",
+    "Datos relativos al sexo",
+    "Datos inexactos desde su inscripción en un registro público",
+    "Medios de prueba",
+    "Práctica administrativa consistente en solicitar la prueba de haberse sometido a una cirugía de cambio de sexo"
+   ],
+   "articulos": [
+    "Artículo 5, apartado 1, letra d)",
+    "Artículo 16",
+    "Artículo 23"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023CJ0247"
+  },
+  {
+   "celex": "62023CJ0638",
+   "asunto": "C-638/23",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2025-02-27",
+   "materias": [
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales",
+    "Concepto de “responsable del tratamiento”",
+    "Designación directa del responsable del tratamiento por el Derecho nacional",
+    "Entidad administrativa auxiliar al servicio de un gobierno regional",
+    "Falta de personalidad jurídica",
+    "Falta de capacidad jurídica propia",
+    "Determinación de los fines y medios del tratamiento"
+   ],
+   "articulos": [
+    "Artículo 4, apartado 7"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023CJ0638"
+  },
+  {
+   "celex": "62022CJ0203",
+   "asunto": "C-203/22",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2025-02-27",
+   "materias": [
+    "Protección de datos personales",
+    "Decisiones automatizadas, incluida la elaboración de perfiles",
+    "“Scoring”",
+    "Apreciación de la solvencia de una persona física",
+    "Acceso a la información significativa sobre la lógica aplicada a la elaboración de perfiles",
+    "Verificación de la exactitud de la información facilitada",
+    "Secreto comercial",
+    "Datos personales de terceros"
+   ],
+   "articulos": [
+    "Artículo 15, apartado 1, letra h)",
+    "Artículo 2, punto 1"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62022CJ0203"
+  },
+  {
+   "celex": "62023CJ0383",
+   "asunto": "C-383/23",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2025-02-13",
+   "materias": [
+    "Protección de datos personales",
+    "Concepto de “empresa”",
+    "Sociedad matriz y filial",
+    "Infracción de dicho Reglamento por una filial",
+    "Cálculo del importe de la multa",
+    "Consideración del volumen de negocio global del grupo del que forma parte esa filial"
+   ],
+   "articulos": [
+    "Artículo 83, apartados 4 a 6 y 9"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023CJ0383"
+  },
+  {
+   "celex": "62023TJ0070",
+   "asunto": "T-70/23",
+   "tribunal": "Tribunal General",
+   "fecha": "2025-01-29",
+   "materias": [
+    "Protección de datos personales",
+    "Decisión vinculante por la que se dan instrucciones a una autoridad de control principal para que amplíe el ámbito de la investigación y elabore un proyecto de decisión adicional",
+    "Competencia del Comité Europeo de Protección de Datos"
+   ],
+   "articulos": [
+    "Artículo 65, apartado 1, letra a), del Reglamento (UE) 2016/679"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023TJ0070"
+  },
+  {
+   "celex": "62023TJ0127",
+   "asunto": "T-127/23",
+   "tribunal": "Tribunal General",
+   "fecha": "2025-01-22",
+   "materias": [
+    "Acceso a los documentos",
+    "Decisiones relativas a informaciones arancelarias vinculantes",
+    "Denegación de acceso",
+    "Concepto de “documento”",
+    "Inversión sustancial",
+    "Excepción relativa a la protección de los datos personales",
+    "Excepción relativa a la protección de los intereses comerciales de terceros"
+   ],
+   "articulos": [],
+   "url": "https://publications.europa.eu/resource/celex/62023TJ0127"
+  },
+  {
+   "celex": "62023CJ0416",
+   "asunto": "C-416/23",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2025-01-09",
+   "materias": [
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales",
+    "Funciones de la autoridad de control",
+    "Conceptos de “solicitud” y de “solicitudes excesivas”",
+    "Establecimiento de una tasa razonable o negativa a actuar respecto de las solicitudes que sean manifiestamente infundadas o excesivas",
+    "Criterios que pueden orientar la decisión de la autoridad de control",
+    "Concepto de “reclamación”"
+   ],
+   "articulos": [
+    "Artículo 57, apartados 1, letra f), y 4",
+    "Artículo 77, apartado 1"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023CJ0416"
+  },
+  {
+   "celex": "62023CJ0394",
+   "asunto": "C-394/23",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2025-01-09",
+   "materias": [
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales",
+    "Minimización de datos",
+    "Licitud del tratamiento",
+    "Datos relativos al término de cortesía y a la identidad de género",
+    "Venta en línea de títulos de transporte",
+    "Derecho de oposición"
+   ],
+   "articulos": [
+    "Artículo 5, apartado 1, letra c)",
+    "Artículo 6, apartado 1",
+    "Artículo 21"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62023CJ0394"
+  },
+  {
+   "celex": "62022TJ0354",
+   "asunto": "T-354/22",
+   "tribunal": "Tribunal General",
+   "fecha": "2025-01-08",
+   "materias": [
+    "Tratamiento de datos personales",
+    "Protección de las personas físicas en lo que respecta al tratamiento de datos personales por las instituciones, órganos y organismos de la Unión",
+    "Concepto de “transferencia de datos personales a terceros países”",
+    "Transferencia de datos con ocasión de la consulta de un sitio de Internet",
+    "EU Login",
+    "Recurso de anulación",
+    "Acto no recurrible",
+    "Inadmisibilidad"
+   ],
+   "articulos": [],
+   "url": "https://publications.europa.eu/resource/celex/62022TJ0354"
+  }
+ ]
+}

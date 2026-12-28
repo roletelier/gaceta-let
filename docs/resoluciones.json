@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "resoluciones": [
     {
       "id": "AEPD-BOE-A-2025-9383-1",
@@ -933,6 +933,84 @@
       "analisis": "El problema es de diseño. Se trataban datos de menores antes de saber su edad y la edad declarada no bastaba como control. Además de la multa, se ordenó eliminar los datos recogidos irregularmente.",
       "contexto": "En TikTok se podían ver videos sin tener cuenta, y las personas adolescentes podían registrarse sin que sus padres intervinieran. La plataforma solo preguntaba la edad. Se sancionó tratar datos de menores sin una base válida y sin medidas eficaces para impedirlo.",
       "causal": "Infracción a las bases legales del tratamiento y a los principios de prevención y responsabilidad proactiva."
+    },
+    {
+      "id": "TJUE-T-8-24",
+      "pais": "Unión Europea",
+      "autoridad": "TJUE",
+      "tipo": "Sentencia",
+      "fecha_firma": "2026-12-09",
+      "fecha_publicacion": "2026-12-09",
+      "responsable": "T-8/24 · Meta Platforms Ireland",
+      "sector": "Plataformas digitales",
+      "gravedad": null,
+      "multa_original": null,
+      "moneda": null,
+      "multa_eur": null,
+      "reduccion": null,
+      "url_fuente": "https://publications.europa.eu/resource/celex/62024TJ0008",
+      "fuentes_hechos": [
+        "https://publications.europa.eu/resource/celex/62024TJ0008"
+      ],
+      "fuente_oficial": true,
+      "leido_completo": true,
+      "validada": false,
+      "expediente": "T‑8/24",
+      "conducta": "Licitud del tratamiento",
+      "articulos": "RGPD 6.1 b) y f), 58.2 f) y 66.2",
+      "titular": "Meta pierde la impugnación contra la prohibición de publicidad basada en el comportamiento",
+      "parte": "Meta Platforms Ireland (presentó el recurso)",
+      "contexto": "El Comité Europeo de Protección de Datos ordenó en 2023, con carácter urgente, prohibir a Meta usar datos de Facebook e Instagram para publicidad basada en el comportamiento apoyándose en el contrato o en el interés legítimo. Lo pidió la autoridad de Noruega porque la empresa seguía sin una base de licitud adecuada. Meta pidió anular la decisión y el Tribunal General rechazó el recurso.",
+      "causal": "Infracción al principio de licitud. Se confirma la prohibición del tratamiento.",
+      "hechos": "En diciembre de 2022 la autoridad de Irlanda resolvió que Meta no podía basar esa publicidad en el contrato. Meta pasó a invocar el interés legítimo en abril de 2023 y en julio ofreció pedir consentimiento. En octubre de 2023 el Comité adoptó la prohibición para todo el Espacio Económico Europeo.",
+      "resumen": "La publicidad basada en el comportamiento no es objetivamente necesaria para prestar una red social y el interés legítimo de Meta cede ante los derechos de quienes la usan. El Comité puede imponer con urgencia medidas definitivas en todo el Espacio Económico Europeo cuando las infracciones persisten.",
+      "infracciones": [
+        "Principio de licitud (art. 6.1 RGPD)",
+        "Necesidad para ejecutar el contrato (art. 6.1 b) RGPD)",
+        "Interés legítimo y ponderación de derechos (art. 6.1 f) RGPD)",
+        "Decisión vinculante urgente (art. 66.2 RGPD)"
+      ],
+      "analisis": "Mencionar un tratamiento en las condiciones del servicio no lo convierte en necesario para el contrato. Frente al interés legítimo pesaron la recogida masiva, el seguimiento intrusivo y que las personas usuarias no podían esperar razonablemente ese uso. El responsable debe demostrar que no existe una alternativa menos invasiva.",
+      "relevancia_chile": "Arts. 13 letras c) y d) de la Ley 21.719. Quien financie un servicio con perfilamiento deberá justificar por qué el contrato o el interés legítimo alcanzan sin pedir consentimiento.",
+      "agregada": "2026-12-28"
+    },
+    {
+      "id": "TJUE-C-528-25",
+      "pais": "Unión Europea",
+      "autoridad": "TJUE",
+      "tipo": "Sentencia",
+      "fecha_firma": "2026-11-19",
+      "fecha_publicacion": "2026-11-19",
+      "responsable": "C-528/25 · Firmenauskunft P.U.R.",
+      "sector": null,
+      "gravedad": null,
+      "multa_original": null,
+      "moneda": null,
+      "multa_eur": null,
+      "reduccion": null,
+      "url_fuente": "https://publications.europa.eu/resource/celex/62025CJ0528",
+      "fuentes_hechos": [
+        "https://publications.europa.eu/resource/celex/62025CJ0528"
+      ],
+      "fuente_oficial": true,
+      "leido_completo": true,
+      "validada": false,
+      "expediente": "C‑528/25",
+      "conducta": "Comunicaciones comerciales",
+      "articulos": "Directiva 2002/58 13.3 y 13.5",
+      "titular": "Quien trabaja por cuenta propia también está protegido contra las llamadas de venta",
+      "parte": "Firmenauskunft P.U.R. GmbH (guía de empresas en línea, parte del juicio)",
+      "contexto": "Una guía de empresas en línea llamó sin consentimiento previo a una persona que trabaja por cuenta propia y después le cobró un contrato de inscripción aceptado en esa llamada. La ley alemana bastaba con un consentimiento implícito cuando la llamada iba dirigida a quien actuaba como profesional. Se discutió si la protección europea alcanza a estas personas y si el contrato debe quedar sin efecto.",
+      "causal": "Sin infracción declarada. Se interpreta la protección contra llamadas de venta no solicitadas.",
+      "hechos": "La llamada se hizo en marzo de 2021 y la factura llegó dos días después. La persona impugnó el contrato y en la apelación alegó además que no se le informó sobre el tratamiento de sus datos.",
+      "resumen": "La protección frente a llamadas de venta no solicitadas cubre a toda persona natural, también cuando actúa con fines comerciales. El derecho europeo no obliga a anular el contrato nacido de la llamada ni a indemnizarlo, siempre que las sanciones sean efectivas.",
+      "infracciones": [
+        "Comunicaciones no solicitadas con fines de venta directa (art. 13.3 Directiva 2002/58)",
+        "Protección de las personas naturales que actúan con fines comerciales (art. 13.5)"
+      ],
+      "analisis": "Un dato de la actividad profesional sigue siendo un dato personal. Si el país optó por exigir consentimiento, no puede presumirlo porque quien recibe la llamada sea profesional. La norma protege la intimidad y los datos, no la libertad de contratar frente al efecto sorpresa.",
+      "relevancia_chile": "Art. 8 letra b) de la Ley 21.719. Permite oponerse al tratamiento con fines exclusivos de marketing directo, un modelo de oposición que conviene revisar en las campañas telefónicas.",
+      "agregada": "2026-12-28"
     }
   ]
 }

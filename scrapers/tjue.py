@@ -55,6 +55,10 @@ def main():
             r = ficha(c, fechas[c], f["titulo"]["value"])
             if r:
                 fallos[c] = r
+    previo = RAIZ / "docs" / "tjue.json"
+    if previo.exists():  # el servicio a veces omite titulos; un fallo ya indexado no se borra
+        for r in json.loads(previo.read_text(encoding="utf-8"))["fallos"]:
+            fallos.setdefault(r["celex"], r)
     print(f"{len(todos)} sentencias revisadas, {len(todos) - len(con_titulo)} sin titulo en espanol")
     if not fallos:  # no pisar el indice si el servicio devuelve vacio
         sys.exit("ERROR: el servicio no devolvio fallos; se conserva el indice anterior.")

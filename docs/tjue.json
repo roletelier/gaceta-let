@@ -24,6 +24,41 @@
    "url": "https://publications.europa.eu/resource/celex/62025CJ0227"
   },
   {
+   "celex": "62024TJ0008",
+   "asunto": "T-8/24",
+   "tribunal": "Tribunal General",
+   "fecha": "2026-12-09",
+   "materias": [
+    "Protección de datos personales",
+    "Decisión vinculante urgente",
+    "Licitud del tratamiento"
+   ],
+   "articulos": [
+    "Artículo 66, apartado 2, del Reglamento 2016/679",
+    "Artículo 6, apartado 1, párrafo primero, letras b) y f), del Reglamento 2016/679"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62024TJ0008"
+  },
+  {
+   "celex": "62025CJ0528",
+   "asunto": "C-528/25",
+   "tribunal": "Tribunal de Justicia",
+   "fecha": "2026-11-19",
+   "materias": [
+    "Protección de la intimidad y de los datos personales",
+    "Llamadas telefónicas comerciales no solicitadas dirigidas a abonados que son personas físicas y actúan en condición de empresarios",
+    "Práctica denominada “cold calling”",
+    "Guías de empresas",
+    "Inscripción mediante pago",
+    "Efecto sobre la validez del contrato",
+    "Perjuicio indemnizable"
+   ],
+   "articulos": [
+    "Artículo 13, apartados 3 y 5"
+   ],
+   "url": "https://publications.europa.eu/resource/celex/62025CJ0528"
+  },
+  {
    "celex": "62023CJ0698",
    "asunto": "C-698/23",
    "tribunal": "Tribunal de Justicia",

@@ -127,6 +127,8 @@ function pintar(){
  $("lista").replaceChildren(...l.map(r=>{const c=el("details",null,"entrada"),sum=el("summary"),det=el("div",null,"detalle"),link=el("a",r.pais==="Chile"?"Buscar el fallo oficial"+(r.expediente?" · "+r.expediente:"")+" →":r.fuente_oficial===false?"Nota de prensa →":r.tipo==="Sentencia"?"Leer el fallo oficial →":"Fuente oficial →");
   const monto=r.tipo==="Sentencia"?"Fallo":r.multa_eur?eur(r.multa_eur):r.multa_original?r.moneda+" "+r.multa_original.toLocaleString("es-CL"):r.sancion;
   if(/^https:\/\//.test(r.url_fuente)){link.href=r.url_fuente;link.target="_blank";link.rel="noopener"}
+  // Chile: el buscador oficial no permite enlazar un fallo sin cuenta; si hay copia abierta, va como enlace principal
+  const copia=r.pais==="Chile"&&/^https:\/\//.test(r.url_resolucion||"");if(copia){link.href=r.url_resolucion;link.textContent="Leer el fallo (PDF) · "+r.expediente+" →"}
   if(esNuevo(r))sum.append(el("span","Nuevo","nuevo"));
   sum.append(el("h2",r.titular||r.responsable));
   if(r.contexto)sum.append(el("span",r.contexto,"resumen"));
@@ -137,8 +139,8 @@ function pintar(){
   if(!r.contexto)bloque("Qué pasó",r.hechos);bloque("Qué se resolvió",r.resumen);bloque("Análisis",r.analisis);
   if((r.infracciones||[]).length){const u=el("ul");r.infracciones.forEach(x=>u.append(el("li",x)));det.append(el("h4",r.tipo==="Sentencia"?"Principios y obligaciones en juego":"Principios y obligaciones infringidos"),u)}
   bloque("Por qué importa en Chile",r.relevancia_chile);if((r.relevancia_chile||"").includes("21.719"))det.append(el("p","La Ley 21.719 rige desde el 15 de octubre de 2027.","s"));
-  bloque("Normas",r.articulos);if(r.pais==="Chile"&&r.expediente)det.append(el("p","El buscador del Poder Judicial no permite enlace directo sin cuenta. Escribe el rol en Búsqueda avanzada.","s"));
-  if(/^https:\/\//.test(r.url_resolucion||"")){const p=el("p"),x=el("a","Leer la resolución completa ("+r.expediente+") →");x.href=r.url_resolucion;x.target="_blank";x.rel="noopener";p.append(x);det.append(p)}
+  bloque("Normas",r.articulos);if(r.pais==="Chile"&&r.expediente){const p=el("p",copia?"El PDF es una copia publicada por Diario Constitucional. Para verificarlo, escribe el rol en Búsqueda avanzada del ":"El buscador del Poder Judicial no permite enlace directo sin cuenta. Escribe el rol en Búsqueda avanzada.","s");if(copia){const o=el("a","buscador del Poder Judicial");o.href=r.url_fuente;o.target="_blank";o.rel="noopener";p.append(o,".")}det.append(p)}
+  if(!copia&&/^https:\/\//.test(r.url_resolucion||"")){const p=el("p"),x=el("a","Leer la resolución completa ("+r.expediente+") →");x.href=r.url_resolucion;x.target="_blank";x.rel="noopener";p.append(x);det.append(p)}
   if((r.fuentes_hechos||[]).length){const f=el("p",r.tipo==="Sentencia"?"Texto oficial: ":r.fuente_oficial?"Fuente oficial: ":"Fuentes secundarias: ","s");r.fuentes_hechos.forEach((u,i)=>{if(/^https:\/\//.test(u)){const x=el("a",new URL(u).hostname.replace("www.",""));x.href=u;x.target="_blank";x.rel="noopener";f.append(i?", ":"",x)}});det.append(f)}
   const pie=el("div",null,"pie");pie.append(link);det.append(pie);
   c.append(sum,det);return c}));
